@@ -72,17 +72,17 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "h1",
-          imageSrc: "http://img.b2bpic.net/free-photo/brunette-girl-posing-with-exotic-leaves_23-2148179486.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/brunette-girl-posing-with-exotic-leaves_23-2148179486.jpg?_wi=1",
           imageAlt: "Salon Interior",
         },
         {
           id: "h2",
-          imageSrc: "http://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265951.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265951.jpg?_wi=1",
           imageAlt: "Manicure Service",
         },
         {
           id: "h3",
-          imageSrc: "http://img.b2bpic.net/free-photo/cosmetologist-applying-mask-face-client-beauty-salon_1303-16768.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cosmetologist-applying-mask-face-client-beauty-salon_1303-16768.jpg?_wi=1",
           imageAlt: "Facial Treatment",
         },
         {
@@ -136,7 +136,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/side-view-client-worker-wearing-masks-nail-salon_23-2148694577.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/brunette-girl-posing-with-exotic-leaves_23-2148179486.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/brunette-girl-posing-with-exotic-leaves_23-2148179486.jpg?_wi=2",
           imageAlt: "manicure service aesthetic salon",
         },
         {
@@ -148,7 +148,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/side-view-female-friends-applying-beauty-product_23-2148655798.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265951.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/nail-art-professional-working-client-nails_23-2149265951.jpg?_wi=2",
           imageAlt: "manicure service aesthetic salon",
         },
         {
@@ -160,7 +160,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/close-up-woman-laying-back_23-2148263413.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/cosmetologist-applying-mask-face-client-beauty-salon_1303-16768.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cosmetologist-applying-mask-face-client-beauty-salon_1303-16768.jpg?_wi=2",
           imageAlt: "manicure service aesthetic salon",
         },
       ]}
